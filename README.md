@@ -1,2 +1,2 @@
 # textutills
-Textutills help you to manipulating text in the browser
+Textutills help you abdsto manipulating text in the browser
